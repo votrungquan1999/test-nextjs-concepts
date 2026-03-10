@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Concepts Testing
+
+A playground project for experimenting with Next.js App Router concepts and patterns.
+
+## Tech Stack
+
+- **Next.js** 15 (App Router, Turbopack)
+- **React** 19
+- **TypeScript** 5
+- **Tailwind CSS** 3
+- **Biome** (formatter & linter)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun install
+bun run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Test Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Each test page lives under `src/app/tests/` and explores a specific Next.js concept:
 
-## Learn More
+| Route | Concept |
+|-------|---------|
+| `/tests/lcp_streaming` | **LCP & Suspense Streaming** — compares page-level vs component-level Suspense and their impact on Largest Contentful Paint |
+| `/tests/no_ssr_layout` | **No SSR in Layout** — disabling SSR for specific components using `next/dynamic` |
+| `/tests/react_use_api` | **React `use` API** — experimenting with the React 19 `use()` hook |
+| `/tests/unauthorized` | **Auth Interrupts** — Next.js `unauthorized()` flow via `authInterrupts` experimental flag |
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/app/
+├── layout.tsx              # Root layout
+├── page.tsx                # Home page with links to all tests
+└── tests/
+    ├── lcp_streaming/      # Suspense streaming vs blocking
+    ├── no_ssr_layout/      # Dynamic imports, no SSR
+    ├── react_use_api/      # React use() API
+    └── unauthorized/       # Auth interrupts
+```
