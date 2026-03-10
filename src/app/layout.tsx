@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { cookies } from "next/headers";
+// import { cookies } from "next/headers";
 
 export const metadata: Metadata = {
 	title: "Create Next App",
@@ -12,7 +12,7 @@ export default async function RootLayout({
 }: Readonly<{
 	children: React.ReactNode;
 }>) {
-	await cookies();
+	// await cookies();
 
 	return (
 		<html lang="en">

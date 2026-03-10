@@ -1,7 +1,8 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { createContext, useContext } from "react";
-import NoSSR from "src/components/NoSSR";
+// import NoSSR from "src/components/NoSSR";
 
 const RandomContext = createContext<number | null>(null);
 
@@ -21,7 +22,9 @@ function RandomProvider({
 
 // export default RandomProvider;
 
-export default NoSSR(RandomProvider);
+// export default NoSSR(RandomProvider);
+
+export default dynamic(() => Promise.resolve(RandomProvider), { ssr: false });
 
 export function useRandom() {
 	return useContext(RandomContext);
