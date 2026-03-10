@@ -32,6 +32,13 @@ export default function Home() {
 				>
 					Unauthorized Page
 				</Link>
+
+				<Link
+					href="/tests/lcp_streaming"
+					className="text-blue-500 hover:text-blue-600 underline"
+				>
+					LCP &amp; Suspense Streaming
+				</Link>
 			</div>
 		</div>
 	);
