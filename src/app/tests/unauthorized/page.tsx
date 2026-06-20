@@ -1,11 +1,11 @@
-import { unauthorized } from 'next/navigation'
+import { unauthorized } from "next/navigation";
 
 async function getData() {
-  unauthorized()
+	unauthorized();
 }
 
 export default async function Unauthorized() {
-  await getData()
+	await getData();
 
-  return <div>this should not be rendered</div>
+	return <div>this should not be rendered</div>;
 }

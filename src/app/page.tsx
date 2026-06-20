@@ -39,6 +39,13 @@ export default function Home() {
 				>
 					LCP &amp; Suspense Streaming
 				</Link>
+
+				<Link
+					href="/tests/reel_embed"
+					className="text-blue-500 hover:text-blue-600 underline"
+				>
+					Reel Embed Playground (YouTube / TikTok)
+				</Link>
 			</div>
 		</div>
 	);
