@@ -4,7 +4,9 @@
   "categories": [
     "component-architecture",
     "database-patterns",
+    "knowledge-base",
     "meta-rules",
+    "principles",
     "react-hooks",
     "react-server-components",
     "styling-tailwind",
@@ -12,21 +14,28 @@
     "typescript-conventions",
     "url-state-management"
   ],
-  "skills": [
-    "bdd-design",
-    "code-refactoring",
-    "context7",
-    "create-implementation-plan",
-    "tdd-design",
-    "test-quality-reviewer",
-    "web-search"
-  ],
   "workflows": [
     "commit-plan",
     "feature-development",
     "repo-knowledge",
     "review-changes",
     "structured-brainstorming"
+  ],
+  "skills": [
+    "bdd-design",
+    "code-refactoring",
+    "context7",
+    "create-implementation-plan",
+    "create-pr",
+    "find-patterns",
+    "knowledge-base",
+    "orchestrated-feature-dev",
+    "review-changes",
+    "root-cause-analysis",
+    "setup-private-skills",
+    "tdd-design",
+    "test-quality-reviewer",
+    "web-search"
   ],
   "scope": [
     "personal"
